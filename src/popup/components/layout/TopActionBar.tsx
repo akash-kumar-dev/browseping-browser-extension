@@ -26,12 +26,13 @@ const TopActionBar: React.FC<TopActionBarProps> = ({
       <div className="flex items-center space-x-1">
         <button
           onClick={onNotifications}
-          className="p-2 text-gray-500 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors relative"
+          className="p-2 text-gray-500 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors relative active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
           title="Notifications"
+          aria-label="Notifications"
         >
           <FiBell size={20} />
           {notificationCount > 0 && (
-            <span className="absolute -top-1 -right-1 min-w-[18px] h-[18px] bg-red-500 text-white text-xs rounded-full flex items-center justify-center">
+            <span className="absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 bg-red-500 text-white text-[10px] leading-none rounded-full flex items-center justify-center font-semibold ring-2 ring-white">
               {notificationCount > 99 ? '99+' : notificationCount}
             </span>
           )}
@@ -39,8 +40,9 @@ const TopActionBar: React.FC<TopActionBarProps> = ({
         
         <button
           onClick={onRefresh}
-          className="p-2 text-gray-500 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors"
+          className="p-2 text-gray-500 hover:text-blue-600 hover:bg-blue-50 rounded-lg transition-colors active:scale-95 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
           title="Refresh"
+          aria-label="Refresh"
         >
           <FiRefreshCw size={20} />
         </button>

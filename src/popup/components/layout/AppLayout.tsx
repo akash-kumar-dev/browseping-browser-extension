@@ -21,7 +21,7 @@ const AppLayout: React.FC<AppLayoutProps> = ({
     <div className="min-h-[600px] w-[400px] bg-white flex flex-col h-[600px]">
       {/* Top Action Bar */}
       {showTopActions && (
-        <div className="sticky top-0 z-20 bg-white border-b border-gray-100 px-4 py-2">
+        <div className="sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-gray-100 shadow-sm px-4 py-2">
           <TopActionBar 
             onRefresh={onRefresh} 
             onNotifications={onNotifications}
@@ -36,7 +36,7 @@ const AppLayout: React.FC<AppLayoutProps> = ({
       </div>
       
       {/* Bottom Navigation */}
-      <div className="sticky bottom-0 z-20 bg-white border-t border-gray-100">
+      <div className="sticky bottom-0 z-20 bg-white/95 backdrop-blur border-t border-gray-100 shadow-[0_-1px_3px_rgba(0,0,0,0.04)]">
         <BottomNavigation />
       </div>
     </div>
